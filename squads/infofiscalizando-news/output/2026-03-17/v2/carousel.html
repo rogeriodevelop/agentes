@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 1080px;
+            font-family: 'Inter', sans-serif;
+            background-color: #0c1424;
+            color: #ffffff;
+        }
+
+        .slide {
+            width: 1080px;
+            height: 1080px;
+            padding: 80px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            background: linear-gradient(145deg, #0c1424 0%, #1a2a44 100%);
+            border-bottom: 2px solid #000;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 120px;
+            background: rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            padding: 0 80px;
+            box-sizing: border-box;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer b {
+            font-weight: 900;
+            color: #d4af37;
+            margin-right: 15px;
+            font-size: 28px;
+        }
+
+        .footer span {
+            font-size: 24px;
+            opacity: 0.8;
+            letter-spacing: 1px;
+        }
+
+        .alert-tag {
+            background: #d43737;
+            color: white;
+            padding: 10px 20px;
+            font-weight: 900;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 30px;
+            font-size: 24px;
+            border-radius: 4px;
+            width: fit-content;
+        }
+
+        h1 {
+            font-size: 72px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+
+        .highlight {
+            color: #d4af37;
+        }
+
+        p {
+            font-size: 42px;
+            line-height: 1.4;
+            opacity: 0.9;
+        }
+
+        .author-photo {
+            width: 450px;
+            height: 450px;
+            border-radius: 50%;
+            border: 8px solid #d4af37;
+            margin-bottom: 40px;
+            object-fit: cover;
+            box-shadow: 0 0 50px rgba(212, 175, 55, 0.3);
+        }
+
+        .author-name {
+            font-size: 60px;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+
+        .author-title {
+            font-size: 30px;
+            opacity: 0.7;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+
+        /* Slide 1 uses generated cover */
+        #slide-1 {
+            background: url('capa.png') no-repeat center center;
+            background-size: cover;
+        }
+        #slide-1 * { display: none; }
+        #slide-1 .footer { display: flex; }
+
+    </style>
+</head>
+<body>
+
+    <!-- SLIDE 1: CAPA (Generated) -->
+    <div id="slide-1" class="slide">
+        <div class="footer"><b>ROGERIO SANTOS</b> <span>| INFOFISCALIZANDO</span></div>
+    </div>
+
+    <!-- SLIDE 2: Calendário -->
+    <div id="slide-2" class="slide">
+        <h1>Prepare o <br><span class="highlight">Cronograma!</span> ⏳</h1>
+        <p>- Início da entrega: <b>23 de Março</b>.<br>
+           - Prazo final: <b>29 de Maio</b>.<br>
+           - Programa disponível: <b>20 de Março</b>.</p>
+        <div class="footer"><b>ROGERIO SANTOS</b> <span>| INFOFISCALIZANDO</span></div>
+    </div>
+
+    <!-- SLIDE 3: Limites -->
+    <div id="slide-3" class="slide">
+        <h1>O limite <span class="highlight">SUBIU!</span> ✅</h1>
+        <p>Obrigatório declarar se recebeu em 2025:<br>
+           - Tributáveis: acima de <b>R$ 35.584,00</b>.<br>
+           - Patrimônio: acima de <b>R$ 800.000,00</b>.</p>
+        <div class="footer"><b>ROGERIO SANTOS</b> <span>| INFOFISCALIZANDO</span></div>
+    </div>
+
+    <!-- SLIDE 4: Restituição -->
+    <div id="slide-4" class="slide">
+        <h1>Restituição em <span class="highlight">4 LOTES</span> 🚀</h1>
+        <p>29/Maio, 30/Junho, 31/Julho e 28/Agosto.<br><br>
+           <b>Dica:</b> Use a pré-preenchida e PIX (Chave CPF) para entrar na prioridade!</p>
+        <div class="footer"><b>ROGERIO SANTOS</b> <span>| INFOFISCALIZANDO</span></div>
+    </div>
+
+    <!-- SLIDE 5: Bets -->
+    <div id="slide-5" class="slide">
+        <div class="alert-tag">🚩 ALERTA</div>
+        <h1>O Leão nas <span class="highlight">BETs</span> 🎲</h1>
+        <p>Ganhos acima de <b>R$ 28.467,20</b> devem ser declarados. Cuidado com o saldo em conta acima de R$ 5 mil!</p>
+        <div class="footer"><b>ROGERIO SANTOS</b> <span>| INFOFISCALIZANDO</span></div>
+    </div>
+
+    <!-- SLIDE 6: Cashback -->
+    <div id="slide-6" class="slide">
+        <h1>O Novo <span class="highlight">"Cashback"</span> 💸</h1>
+        <p>Restituição automática para quem teve retenção mas era isento. Beneficia 4 milhões de brasileiros em Julho!</p>
+        <div class="footer"><b>ROGERIO SANTOS</b> <span>| INFOFISCALIZANDO</span></div>
+    </div>
+
+    <!-- SLIDE 7: Checklist -->
+    <div id="slide-7" class="slide">
+        <h1>Checklist <span class="highlight">2026</span> 📋</h1>
+        <p>- Informes de rendimentos.<br>
+           - Recibos médicos/educação.<br>
+           - CPF de dependentes.<br>
+           - Documentos de bens e direitos.</p>
+        <div class="footer"><b>ROGERIO SANTOS</b> <span>| INFOFISCALIZANDO</span></div>
+    </div>
+
+    <!-- SLIDE 8: CTA -->
+    <div id="slide-8" class="slide" style="align-items: center; text-align: center;">
+        <img src="avatar_original.jpg" class="author-photo" style="width:320px; height:320px;">
+        <div class="author-name">ROGERIO SANTOS</div>
+        <div class="author-title">INFOFISCALIZANDO</div>
+        <h1>Sua empresa está <span class="highlight">PRONTA?</span> 👇</h1>
+        <div class="footer" style="justify-content: center;">COMENTA "LEÃO" PARA O CHECKLIST</div>
+    </div>
+
+</body>
+</html>

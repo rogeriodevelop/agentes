@@ -1,0 +1,7 @@
+id,name,role,path
+pedro-pesquisa,Pedro Pesquisa,Researcher,./agents/pedro-pesquisa.agent.md
+luciana-lei,Luciana Lei,Validator,./agents/luciana-lei.agent.md
+carlos-carrossel,Carlos Carrossel,Copywriter,./agents/carlos-carrossel.agent.md
+diego-design,Diego Design,Designer,./agents/diego-design.agent.md
+vera-veredito,Vera Veredito,Reviewer,./agents/vera-veredito.agent.md
+geraldo-gestor,Geraldo Gestor,Manager,./agents/geraldo-gestor.agent.md

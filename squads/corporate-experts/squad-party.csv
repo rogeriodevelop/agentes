@@ -1,0 +1,6 @@
+id,name,role,path
+felipe-financas,Felipe Finanças,Administrador Analista,./agents/felipe-financas.agent.md
+caio-contador,Caio Contador,Auditor Contábil,./agents/caio-contador.agent.md
+amanda-advogada,Amanda Advogada,Especialista em Direito Empresarial & Compliance,./agents/amanda-advogada.agent.md
+roberto-redator,Roberto Redator,Redator Técnico e Jurídico,./agents/roberto-redator.agent.md
+renata-revisao,Renata Revisão,Auditora de Conformidade e Qualidade Legal,./agents/renata-revisao.agent.md

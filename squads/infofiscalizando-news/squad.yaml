@@ -1,0 +1,82 @@
+squad:
+  name: "Infofiscalizando News"
+  code: "infofiscalizando-news"
+  description: "Squad especialista em transformar notícias virais e técnicas do mundo fiscal em carrosséis estratégicos para o Instagram da Infofiscalizando."
+  icon: "⚖️"
+  agents:
+    - pedro-pesquisa
+    - luciana-lei
+    - carlos-carrossel
+    - diego-design
+    - vera-veredito
+    - geraldo-gestor
+
+skills:
+  - web_search
+  - web_fetch
+  - image_creator
+  - instagram_publisher
+
+data:
+  - pipeline/data/research-brief.md
+  - pipeline/data/domain-framework.md
+  - pipeline/data/quality-criteria.md
+  - pipeline/data/anti-patterns.md
+  - pipeline/data/tone-of-voice.md
+
+pipeline:
+  - step: 01-research
+    name: "Busca de Pautas"
+    agent: pedro-pesquisa
+    action: find-news
+    execution: subagent
+
+  - step: 02-validation
+    name: "Validação Técnica"
+    agent: luciana-lei
+    action: validate-news
+    inputFile: squads/infofiscalizando-news/output/news-found.md
+    execution: inline
+
+  - step: 03-selection
+    name: "Escolha da Notícia"
+    type: checkpoint
+    outputFile: squads/infofiscalizando-news/pipeline/data/selected-news.md
+
+  - step: 04-copywriting
+    name: "Criação do Roteiro"
+    agent: carlos-carrossel
+    action: create-carousel
+    inputFile: squads/infofiscalizando-news/pipeline/data/selected-news.md
+    execution: inline
+
+  - step: 05-design
+    name: "Design da Capa"
+    agent: diego-design
+    action: create-cover
+    inputFile: squads/infofiscalizando-news/output/carousel-script.md
+    execution: subagent
+
+  - step: 06-review
+    name: "Revisão Final"
+    agent: vera-veredito
+    action: final-review
+    on_reject: 04-copywriting
+    execution: inline
+
+  - step: 07-qa
+    name: "Auditoria de Qualidade"
+    agent: geraldo-gestor
+    action: audit-content
+    on_reject: 05-design
+    inputFile: squads/infofiscalizando-news/output/carousel-script.md
+    execution: inline
+
+  - step: 08-publish
+    name: "Publicação Automática"
+    agent: vera-veredito
+    action: publish-instagram
+    skill: instagram-publisher
+    inputFile: squads/infofiscalizando-news/output/carousel-script.md
+    imagesPath: squads/infofiscalizando-news/output/
+    execution: subagent

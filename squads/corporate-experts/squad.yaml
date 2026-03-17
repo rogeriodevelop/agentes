@@ -1,0 +1,25 @@
+name: "Corporate Experts"
+description: "Squad de inteligência financeira, contábil e jurídica focado em relatórios e laudos empresariais baseados em dados."
+version: "1.0.0"
+
+data:
+  - pipeline/data/research-brief.md
+  - pipeline/data/domain-framework.md
+  - pipeline/data/quality-criteria.md
+  - pipeline/data/output-examples.md
+  - pipeline/data/anti-patterns.md
+
+skills:
+  - web_search
+  - web_fetch
+
+agents:
+  - id: felipe-financas
+  - id: caio-contador
+  - id: amanda-advogada
+  - id: roberto-redator
+  - id: renata-revisao
+
+pipeline:
+  strategy: sequential
+  entry_point: pipeline/pipeline.yaml

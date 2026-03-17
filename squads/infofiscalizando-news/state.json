@@ -1,0 +1,68 @@
+{
+  "squad": "infofiscalizando-news",
+  "status": "completed",
+  "step": {
+    "current": 8,
+    "total": 8,
+    "label": "08-publish"
+  },
+  "agents": [
+    {
+      "id": "pedro-pesquisa",
+      "name": "Pedro Pesquisa",
+      "icon": "🕵️",
+      "status": "done",
+      "deliverTo": null,
+      "desk": { "col": 1, "row": 1 }
+    },
+    {
+      "id": "luciana-lei",
+      "name": "Luciana Lei",
+      "icon": "👩‍⚖️",
+      "status": "done",
+      "deliverTo": null,
+      "desk": { "col": 2, "row": 1 }
+    },
+    {
+      "id": "carlos-carrossel",
+      "name": "Carlos Carrossel",
+      "icon": "✍️",
+      "status": "done",
+      "deliverTo": null,
+      "desk": { "col": 1, "row": 2 }
+    },
+    {
+      "id": "diego-design",
+      "name": "Diego Design",
+      "icon": "🎨",
+      "status": "done",
+      "deliverTo": null,
+      "desk": { "col": 2, "row": 2 }
+    },
+    {
+      "id": "vera-veredito",
+      "name": "Vera Veredito",
+      "icon": "👑",
+      "status": "done",
+      "deliverTo": null,
+      "desk": { "col": 1, "row": 3 }
+    },
+    {
+      "id": "geraldo-gestor",
+      "name": "Geraldo Gestor",
+      "icon": "🧐",
+      "status": "done",
+      "deliverTo": null,
+      "desk": { "col": 2, "row": 3 }
+    }
+  ],
+  "handoff": null,
+  "startedAt": "2026-03-17T09:28:30.000Z",
+  "completedAt": "2026-03-17T09:40:00.000Z",
+  "updatedAt": "2026-03-17T09:40:00.000Z",
+  "output": {
+    "post_url": "https://www.instagram.com/p/18100793140746997",
+    "theme": "IRPF 2026 - Regras e Novos Limites",
+    "slides": 8
+  }
+}

@@ -1,0 +1,8 @@
+steps:
+  - file: 01-felipe-financas.md
+  - file: 02-caio-contador.md
+  - file: 03-amanda-advogada.md
+  - file: 04-approve-dados.md
+  - file: 05-roberto-redator.md
+  - file: 06-renata-revisao.md
+  - file: 07-approve-laudo.md

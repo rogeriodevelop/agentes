@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 1080px;
+            font-family: 'Inter', sans-serif;
+            background-color: #0c1424;
+            color: #ffffff;
+        }
+
+        .slide {
+            width: 1080px;
+            height: 1080px;
+            padding: 80px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            background: linear-gradient(145deg, #0c1424 0%, #1a2a44 100%);
+            border-bottom: 2px solid #000;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 120px;
+            background: rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            padding: 0 80px;
+            box-sizing: border-box;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer b {
+            font-weight: 900;
+            color: #d4af37;
+            margin-right: 15px;
+            font-size: 28px;
+        }
+
+        .footer span {
+            font-size: 24px;
+            opacity: 0.8;
+            letter-spacing: 1px;
+        }
+
+        .alert-tag {
+            background: #d43737;
+            color: white;
+            padding: 10px 20px;
+            font-weight: 900;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 30px;
+            font-size: 24px;
+            border-radius: 4px;
+            width: fit-content;
+        }
+
+        h1 {
+            font-size: 72px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+
+        .highlight {
+            color: #d4af37;
+        }
+
+        p {
+            font-size: 42px;
+            line-height: 1.4;
+            opacity: 0.9;
+        }
+
+        .bullet-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 40px;
+        }
+
+        .bullet-list li {
+            font-size: 34px;
+            margin-bottom: 30px;
+            padding-left: 50px;
+            position: relative;
+        }
+
+        .bullet-list li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #d4af37;
+            font-weight: 900;
+        }
+
+        .author-photo {
+            width: 450px;
+            height: 450px;
+            border-radius: 50%;
+            border: 8px solid #d4af37;
+            margin-bottom: 40px;
+            object-fit: cover;
+            box-shadow: 0 0 50px rgba(212, 175, 55, 0.3);
+        }
+
+        .author-name {
+            font-size: 60px;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+
+        .author-title {
+            font-size: 30px;
+            opacity: 0.7;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+
+        /* Background image for cover */
+        #slide-1 {
+            background: url('capa.png') no-repeat center center;
+            background-size: cover;
+        }
+        
+        #slide-1 h1, #slide-1 p, #slide-1 .alert-tag {
+            display: none; /* Text is already in the generated image */
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- SLIDE 1: CAPA -->
+    <div id="slide-1" class="slide">
+        <!-- Background image set via CSS -->
+        <div class="footer"><b>ROGERIO SANTOS</b> <span>| INFOFISCALIZANDO</span></div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div id="slide-2" class="slide">
+        <h1>Dinheiro caiu? <br><span class="highlight">Imposto saiu!</span> 💸</h1>
+        <p>Em 2026, entra em teste o mecanismo de separação automática (Split Payment). No momento que o cliente paga, a parcela do imposto vai direto para o governo.</p>
+        <div class="footer"><b>ROGERIO SANTOS</b> <span>| INFOFISCALIZANDO</span></div>
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div id="slide-3" class="slide">
+        <h1>0,1% e 0,9%: <br><span class="highlight">O teste começou.</span> 📊</h1>
+        <p>O IVA Dual (IBS e CBS) já está rodando em fase experimental. É o período de ajuste para os sistemas integrarem com o banco. 42% das PMEs ainda têm dúvidas.</p>
+        <div class="footer"><b>ROGERIO SANTOS</b> <span>| INFOFISCALIZANDO</span></div>
+    </div>
+
+    <!-- SLIDE 4 -->
+    <div id="slide-4" class="slide">
+        <div class="alert-tag">🚦 ATENÇÃO</div>
+        <h1>Fluxo de <span class="highlight">Caixa</span></h1>
+        <p>Sem o "atraso" lícito do pagamento via guia (GARE/DARF), o valor líquido entra menor na conta. Requer planejamento financeiro mais rígido agora!</p>
+        <div class="footer"><b>ROGERIO SANTOS</b> <span>| INFOFISCALIZANDO</span></div>
+    </div>
+
+    <!-- SLIDE 5 -->
+    <div id="slide-5" class="slide">
+        <h1>Não espere <span class="highlight">2027!</span> 📋</h1>
+        <p>1. Revise seu ERP: Ele está pronto?<br>
+           2. Ajuste o Capital de Giro.<br>
+           3. Consulte sua contabilidade sobre a transição do IBS/CBS.</p>
+        <div class="footer"><b>ROGERIO SANTOS</b> <span>| INFOFISCALIZANDO</span></div>
+    </div>
+
+    <!-- SLIDE 6 -->
+    <div id="slide-6" class="slide" style="align-items: center; text-align: center;">
+        <img src="avatar_original.jpg" class="author-photo">
+        <div class="author-name">ROGERIO SANTOS</div>
+        <div class="author-title">INFOFISCALIZANDO</div>
+        <h1>Sua empresa está <span class="highlight">PRONTA?</span> 👇</h1>
+        <div class="footer" style="justify-content: center;">COMENTA "REFORMA" PARA O GUIA</div>
+    </div>
+
+</body>
+</html>
