@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+.DS_Store
+dist/
+build/
+coverage/
+dashboard/node_modules/
+_opensquad/_browser_profile/
